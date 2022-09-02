@@ -35,7 +35,7 @@ and to plot calibration data:
     spectrum.plot_energy_calibration()
     spectrum.plot_efficiency_calibration()
 
-## Example plots
+# Example plots
 
 Raw data:
 
